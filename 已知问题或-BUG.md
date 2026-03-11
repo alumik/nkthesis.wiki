@@ -1,4 +1,4 @@
-1. 生成出的 PDF 在使用 Microsoft Edge 浏览时会出现字体重影错误（疑似 Microsoft Edge 端的问题），请尽量使用 Adobe Acrobat 或其他软件打开 PDF 文件。
+1. 生成出的 PDF 在使用 Microsoft Edge 浏览时会出现字体重影错误，这是 Chromium 内核渲染引擎的局限性导致的。请尽量使用 Adobe Acrobat 或其他软件打开 PDF 文件。
 
 <img width="628" height="318" alt="屏幕截图 2026-03-11 170547" src="https://github.com/user-attachments/assets/fa8d3640-878d-48e5-a5c3-7006c86deaa8" />
 
